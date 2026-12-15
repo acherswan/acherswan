@@ -1,5 +1,9 @@
 <div align=center>
 
+Hello! If you are a rusame or whatever the retarded ship name is fan who likes cnc and scat, my friend 
+[Kyo](https://github.com/hyakuneko)
+ is looking for some new friends to make. (: Thank you!
+
 i'm the average co09 incel fan
 <table style="width: 500px; margin: 0 auto; border-collapse: collapse;">
   <tr>
