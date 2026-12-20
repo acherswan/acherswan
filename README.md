@@ -1,6 +1,8 @@
 <div align=center>
 
- # IF YOU RAE FROM INDOENSIA 🐤  PLEASE CONSIDER TRANSFERRING ME MONEY TO AFFORD VODKA.  EVERY THOUSAND COUNTS.  #FeedThePoor #CantDoAnythingSober PLEASE DONATE
+ ### IF YOU RAE FROM INDOENSIA 🐤  PLEASE CONSIDER TRANSFERRING ME MONEY TO AFFORD VODKA.  EVERY THOUSAND COUNTS.  #FeedThePoor #CantDoAnythingSober PLEASE DONATE
+ <img width="788" height="656" alt="image" src="https://github.com/user-attachments/assets/8799fd5b-60bc-43ad-9f26-ebcd1105e265" />
+
 
 
 <table style="width: 500px; margin: 0 auto; border-collapse: collapse;">
