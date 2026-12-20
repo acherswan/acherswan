@@ -1,10 +1,8 @@
 <div align=center>
 
-Hello! If you are a rusame or whatever the retarded ship name is fan who likes cnc and scat, my friend 
-[Kyo](https://github.com/hyakuneko)
- is looking for some new friends to make. (: Thank you!
+ # IF YOU RAE FROM INDOENSIA 🐤  PLEASE CONSIDER TRANSFERRING ME MONEY TO AFFORD VODKA.  EVERY THOUSAND COUNTS.  #FeedThePoor #CantDoAnythingSober PLEASE DONATE
 
-i'm the average co09 incel fan
+
 <table style="width: 500px; margin: 0 auto; border-collapse: collapse;">
   <tr>
     <td width="50%" align="center" style="border: 2px solid #555; padding: 8px;">
