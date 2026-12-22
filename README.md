@@ -27,4 +27,4 @@ inactive kind of
     </td>
   </tr>
 </table>
-readme soon
+im a real jeckole enthusiast
