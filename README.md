@@ -1,6 +1,9 @@
 <div align=center>
 
-usually w bsf or friens mentioned below v,  im semi-active only bcs i wanna pop my head off most of the time. i avoid replying 2 whispers its for d better
+inactive kind of  
+
+<img width="200" height="300" alt="image" src="https://github.com/user-attachments/assets/9a137818-25ba-42d6-8b7b-3eebce35731e" />
+
 
 
 
