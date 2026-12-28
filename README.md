@@ -26,7 +26,7 @@ inactive kind of
     </td>
     <td width="50%" align="center" style="border: 2px solid #555; padding: 8px;">
      <details> <summary> <img src="https://file.garden/Z25uzQbA8Ge0bdvU/6caba385-1500-4051-a2b9-578ee2586a94_removalai_preview.png" alt="Right" style="height: 50px; width: auto;"> </summary>
-       <a href="https://kuro.rip/elise"> prey.lol/elise </a>
+       <a href="https://kuro.rip/jecka"> softer.lol/jecka </a>
     </td>
   </tr>
 </table>
