@@ -1,6 +1,7 @@
 <div align=center>
 
-  inactiv unless my friends ask me to hop on
+  inactiv unless my friends ask me to hop on  
+  read my kuro ↓ below before u talk 2 me
 
   <img width="457" height="141" alt="image" src="https://github.com/user-attachments/assets/1997fc6b-6b78-49cc-98c5-b23708566db7" />
 
