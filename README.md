@@ -1,5 +1,8 @@
 <div align=center>
 
+  <img width="521" height="535" alt="image" src="https://github.com/user-attachments/assets/b0b0d98f-10dd-44a1-9eb2-441f2cc71d6e" />
+
+
   inactiv unless my friends ask me to hop on  
   read my kuro ↓ below before u talk 2 me
 
